@@ -176,7 +176,7 @@ function addMessage(kind, text) {
   row.className = `message-row ${kind === "user" ? "user-row" : "bubbl-row"}`;
   row.innerHTML = kind === "user"
     ? `<div class="message-bubble user-bubble"><p></p><span class="message-time">just now</span></div>`
-    : `<div class="message-avatar">b</div><div class="message-bubble bubbl-bubble"><p></p><span class="message-time">just now</span></div>`;
+    : `<div class="message-avatar"><img src="assets/bubbl-character.png" alt="" /></div><div class="message-bubble bubbl-bubble"><p></p><span class="message-time">just now</span></div>`;
   row.querySelector("p").textContent = text;
   chatLog.appendChild(row);
   chatLog.scrollTop = chatLog.scrollHeight;
@@ -186,7 +186,7 @@ function showThinking() {
   const row = document.createElement("div");
   row.className = "message-row bubbl-row thinking-row";
   row.id = "thinkingRow";
-  row.innerHTML = `<div class="message-avatar">b</div><div class="message-bubble bubbl-bubble thinking"><span></span><span></span><span></span><em>Thinking…</em></div>`;
+  row.innerHTML = `<div class="message-avatar"><img src="assets/bubbl-character.png" alt="" /></div><div class="message-bubble bubbl-bubble thinking"><span></span><span></span><span></span><em>Thinking…</em></div>`;
   chatLog.appendChild(row);
   chatLog.scrollTop = chatLog.scrollHeight;
 }

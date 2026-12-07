@@ -40,6 +40,7 @@ The AI key comes from the server-only `getKey()` helper in `minddo-key.js`. It a
 - If the user types a detected private detail, the page highlights the exact local text and reminds them to remove it before sending.
 - The private-detail detector also catches location phrases such as “I live” and “we live” before sending.
 - The header and hero now use the supplied DearBubbl logo, and the promotion line says “Always a place to land.”
+- Bubbl’s purple `b` avatars now use the supplied cloud-character image in the header and chat messages.
 - The page now uses a pale blue and white cloud background, dark navy text, and varied pastel button colors.
 - The large hero logo now sits on a white circle so it stays clear over the cloud background.
 - Completing a daily goal now opens a small square blind-box sticky note with a paper-plane trail and light animation: 25 Common yellow notes, 25 Rare purple notes, 25 Super Rare pink notes, and 25 Legendary blue notes. Found notes stay in the browser collection without repeats. The quote text uses a handwriting style, and the top Gallery button opens the organized collection in its own popup.
